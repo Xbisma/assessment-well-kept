@@ -14,3 +14,4 @@ Students vote on dishes; the cook sees the weekly plan.
 
 ## Screenshots
 See docs/screens.
+
